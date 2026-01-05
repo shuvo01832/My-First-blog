@@ -1,0 +1,21 @@
+nav li{
+    list-style: none;
+    display: inline;
+    margin: 10px;
+}
+nav li a{
+    text-decoration: none;
+}
+nav li:hover{
+    background-color: rgb(174, 12, 25);
+    color: chartreuse;
+}
+footer{
+    text-align: center;
+    color: aquamarine;
+    background: #0b046c;
+    padding-bottom: 10px 20px 30px;
+    margin: 20px 10px 30px;
+
+  
+}

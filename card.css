@@ -1,0 +1,51 @@
+body{
+    max-width: 1170px;
+    margin: 0 auto;
+}
+.card-section{
+    text-align: center;
+}
+.card-container{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    
+}
+.card{
+    width: 300px;
+    border: 2px solid palevioletred;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 10px 10px 10px rebeccapurple;
+    text-align: left;
+}
+.card:hover{
+    background-color: antiquewhite;
+}
+
+.card h2{
+    font-size: 1.25em;
+    font-weight: 700;
+}
+.card img{
+    width:100%;
+    border-radius: 10px;
+}
+
+.card button{
+    background-color: yellow;
+    padding: 10px 30px;
+    border-radius: 10px;
+}
+.card button2{
+    background-color: rgb(170, 101, 15);
+    padding: 10px 30px;
+    border-radius: 10px;
+    cursor: cell;
+}
+.card button3{
+    background-color: rgb(0, 255, 110);
+    padding: 10px 30px;
+    border-radius: 10px;
+    cursor: alias;
+}
